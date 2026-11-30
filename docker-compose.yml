@@ -1,0 +1,43 @@
+services:
+  portfolio:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: august-portfolio:latest
+    container_name: august-portfolio
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m,uid=10001,gid=10001
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - MESSAGES_FILE=/data/messages.txt
+    volumes:
+      - august_portfolio_data:/data
+    deploy:
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 256M
+    expose:
+      - "8080"
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - proxy-network
+
+volumes:
+  august_portfolio_data:
+
+networks:
+  proxy-network:
+    external: true

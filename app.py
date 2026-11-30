@@ -5,15 +5,17 @@ from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 from flask import Flask, render_template, request, jsonify, session, redirect, url_for
 from dotenv import load_dotenv
+from werkzeug.middleware.proxy_fix import ProxyFix
 
 # Load environment variables
 load_dotenv()
 
 app = Flask(__name__)
+app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=1, x_prefix=1)
 app.secret_key = os.getenv('SECRET_KEY', 'portfolio-super-secret-key-129847192')
 
 # Ensure messages are logged in a file for demo purposes
-MESSAGES_FILE = os.path.join(os.path.dirname(__file__), 'messages.txt')
+MESSAGES_FILE = os.getenv('MESSAGES_FILE', os.path.join(os.path.dirname(__file__), 'messages.txt'))
 
 # Social media links
 SOCIAL_LINKS = {
@@ -190,6 +192,10 @@ def send_email_notification(name, email, phone, message):
     except Exception as e:
         print(f"Error sending email: {e}")
         return False
+
+@app.route('/healthz')
+def healthz():
+    return 'OK\n', 200, {'Content-Type': 'text/plain'}
 
 @app.route('/')
 def index():
