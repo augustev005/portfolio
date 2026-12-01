@@ -28,7 +28,7 @@
     <link rel="icon" type="image/png" href="../static/images/mon_logo_AGOS.png">
 </head>
 
-<body>
+<body class="diplomas-page">
 
     <!-- Header / Navigation -->
     <header class="navbar">
@@ -88,6 +88,10 @@
                     Verified certificates, academic training, and official recognitions across software development,
                     artificial intelligence, cybersecurity, digital marketing, child protection, aerospace, and NGO leadership.
                 </p>
+                <div class="protection-notice-pill">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Protected View — Consultation uniquement (téléchargement et copie désactivés)</span>
+                </div>
             </div>
         </section>
 
@@ -96,119 +100,239 @@
             <div class="container">
 
                 <h2 class="subsection-title"><i class="fa-solid fa-certificate"></i> Official Certificates &amp; Attestations</h2>
-                <div class="certs-grid">
+                <div class="certs-grid" id="certsGrid">
 
                     <!-- Cert 1: UNODC -->
-                    <div class="cert-card">
-                        <div class="cert-card-top">
-                            <span class="cert-badge"><i class="fa-solid fa-scale-balanced"></i> Child Protection</span>
-                            <span class="cert-date">Nov 2026</span>
+                    <article class="cert-card cert-card-visual"
+                        data-cert-index="0"
+                        data-cert-src="../static/certificates/previews/certif_unodc_justice_for_children_2026.jpg"
+                        data-cert-title="Justice for Children in the Context of Counter-terrorism"
+                        data-cert-issuer="United Nations Office on Drugs and Crime (UNODC / END VAC / SPARK) — Nov 2026">
+                        <div class="cert-protected-media cert-thumb-wrapper" role="button" tabindex="0"
+                            aria-label="Preview UNODC Certificate">
+                            <img src="../static/certificates/previews/certif_unodc_justice_for_children_2026.jpg"
+                                alt="UNODC Certificate — Justice for Children" class="cert-img" draggable="false" loading="lazy">
+                            <div class="cert-watermark-layer" aria-hidden="true"></div>
+                            <div class="cert-shield-overlay" aria-hidden="true">
+                                <span class="cert-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                            </div>
+                            <div class="cert-print-notice" aria-hidden="true">Document protégé — Consultation uniquement</div>
                         </div>
-                        <h3 class="cert-title">Justice for Children in the Context of Counter-terrorism</h3>
-                        <p class="cert-issuer">United Nations Office on Drugs and Crime (UNODC / END VAC / SPARK)</p>
-                        <a href="../static/certificates/certif_unodc_justice_for_children_2026.pdf"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
-                            <i class="fa-regular fa-file-pdf"></i> View Certificate
-                        </a>
-                    </div>
+                        <div class="cert-card-body">
+                            <div class="cert-card-top">
+                                <span class="cert-badge"><i class="fa-solid fa-scale-balanced"></i> Child Protection</span>
+                                <span class="cert-date">Nov 2026</span>
+                            </div>
+                            <h3 class="cert-title">Justice for Children in the Context of Counter-terrorism</h3>
+                            <p class="cert-issuer">United Nations Office on Drugs and Crime (UNODC / END VAC / SPARK)</p>
+                            <button type="button" class="btn btn-outline btn-sm cert-btn cert-open-btn">
+                                <i class="fa-regular fa-eye"></i> Preview Certificate
+                            </button>
+                        </div>
+                    </article>
 
                     <!-- Cert 2: FORCE-N Marketing Digital -->
-                    <div class="cert-card">
-                        <div class="cert-card-top">
-                            <span class="cert-badge"><i class="fa-solid fa-bullhorn"></i> Digital Marketing</span>
-                            <span class="cert-date">Nov 2026</span>
+                    <article class="cert-card cert-card-visual"
+                        data-cert-index="1"
+                        data-cert-src="../static/certificates/previews/certif_force_n_marketing_digital_2026.jpg"
+                        data-cert-title="Certificat en Marketing Digital"
+                        data-cert-issuer="Programme FORCE-N, Benin Excellence &amp; Mastercard Foundation — Nov 2026">
+                        <div class="cert-protected-media cert-thumb-wrapper" role="button" tabindex="0"
+                            aria-label="Preview FORCE-N Marketing Digital Certificate">
+                            <img src="../static/certificates/previews/certif_force_n_marketing_digital_2026.jpg"
+                                alt="FORCE-N Certificate — Marketing Digital" class="cert-img" draggable="false" loading="lazy">
+                            <div class="cert-watermark-layer" aria-hidden="true"></div>
+                            <div class="cert-shield-overlay" aria-hidden="true">
+                                <span class="cert-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                            </div>
+                            <div class="cert-print-notice" aria-hidden="true">Document protégé — Consultation uniquement</div>
                         </div>
-                        <h3 class="cert-title">Certificat en Marketing Digital</h3>
-                        <p class="cert-issuer">Programme FORCE-N, Benin Excellence &amp; Mastercard Foundation</p>
-                        <a href="../static/certificates/certif_force_n_marketing_digital_2026.pdf"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
-                            <i class="fa-regular fa-file-pdf"></i> View Certificate
-                        </a>
-                    </div>
+                        <div class="cert-card-body">
+                            <div class="cert-card-top">
+                                <span class="cert-badge"><i class="fa-solid fa-bullhorn"></i> Digital Marketing</span>
+                                <span class="cert-date">Nov 2026</span>
+                            </div>
+                            <h3 class="cert-title">Certificat en Marketing Digital</h3>
+                            <p class="cert-issuer">Programme FORCE-N, Benin Excellence &amp; Mastercard Foundation</p>
+                            <button type="button" class="btn btn-outline btn-sm cert-btn cert-open-btn">
+                                <i class="fa-regular fa-eye"></i> Preview Certificate
+                            </button>
+                        </div>
+                    </article>
 
                     <!-- Cert 3: Club EBIOS / ANSSI -->
-                    <div class="cert-card">
-                        <div class="cert-card-top">
-                            <span class="cert-badge"><i class="fa-solid fa-shield-halved"></i> Cybersecurity</span>
-                            <span class="cert-date">Nov 2025</span>
+                    <article class="cert-card cert-card-visual"
+                        data-cert-index="2"
+                        data-cert-src="../static/certificates/previews/certif_club_ebios_2025.jpg"
+                        data-cert-title="Introduction to EBIOS Risk Manager"
+                        data-cert-issuer="Club EBIOS &amp; ANSSI (France) — Nov 2025">
+                        <div class="cert-protected-media cert-thumb-wrapper" role="button" tabindex="0"
+                            aria-label="Preview Club EBIOS Certificate">
+                            <img src="../static/certificates/previews/certif_club_ebios_2025.jpg"
+                                alt="Club EBIOS &amp; ANSSI Certificate" class="cert-img" draggable="false" loading="lazy">
+                            <div class="cert-watermark-layer" aria-hidden="true"></div>
+                            <div class="cert-shield-overlay" aria-hidden="true">
+                                <span class="cert-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                            </div>
+                            <div class="cert-print-notice" aria-hidden="true">Document protégé — Consultation uniquement</div>
                         </div>
-                        <h3 class="cert-title">Introduction to EBIOS Risk Manager</h3>
-                        <p class="cert-issuer">Club EBIOS &amp; ANSSI (France)</p>
-                        <a href="../static/certificates/certif_club_ebios_2025.pdf"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
-                            <i class="fa-regular fa-file-pdf"></i> View Certificate
-                        </a>
-                    </div>
+                        <div class="cert-card-body">
+                            <div class="cert-card-top">
+                                <span class="cert-badge"><i class="fa-solid fa-shield-halved"></i> Cybersecurity</span>
+                                <span class="cert-date">Nov 2025</span>
+                            </div>
+                            <h3 class="cert-title">Introduction to EBIOS Risk Manager</h3>
+                            <p class="cert-issuer">Club EBIOS &amp; ANSSI (France)</p>
+                            <button type="button" class="btn btn-outline btn-sm cert-btn cert-open-btn">
+                                <i class="fa-regular fa-eye"></i> Preview Certificate
+                            </button>
+                        </div>
+                    </article>
 
                     <!-- Cert 4: Mission ShakthiSAT -->
-                    <div class="cert-card">
-                        <div class="cert-card-top">
-                            <span class="cert-badge"><i class="fa-solid fa-rocket"></i> Aerospace</span>
-                            <span class="cert-date">2025 – 2026</span>
+                    <article class="cert-card cert-card-visual"
+                        data-cert-index="3"
+                        data-cert-src="../static/certificates/previews/certif_shakthisat_2025.jpg"
+                        data-cert-title="Mission ShakthiSAT — Moon Landing Day"
+                        data-cert-issuer="Space Kidz India (with ISRO &amp; IN-SPACe) — 2025–2026">
+                        <div class="cert-protected-media cert-thumb-wrapper" role="button" tabindex="0"
+                            aria-label="Preview Mission ShakthiSAT Certificate">
+                            <img src="../static/certificates/previews/certif_shakthisat_2025.jpg"
+                                alt="Space Kidz India — Mission ShakthiSAT Certificate" class="cert-img" draggable="false" loading="lazy">
+                            <div class="cert-watermark-layer" aria-hidden="true"></div>
+                            <div class="cert-shield-overlay" aria-hidden="true">
+                                <span class="cert-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                            </div>
+                            <div class="cert-print-notice" aria-hidden="true">Document protégé — Consultation uniquement</div>
                         </div>
-                        <h3 class="cert-title">Mission ShakthiSAT — Moon Landing Day</h3>
-                        <p class="cert-issuer">Space Kidz India (with ISRO &amp; IN-SPACe)</p>
-                        <a href="../static/certificates/certif_shakthisat_2025.png"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
-                            <i class="fa-regular fa-image"></i> View Certificate
-                        </a>
-                    </div>
+                        <div class="cert-card-body">
+                            <div class="cert-card-top">
+                                <span class="cert-badge"><i class="fa-solid fa-rocket"></i> Aerospace</span>
+                                <span class="cert-date">2025 – 2026</span>
+                            </div>
+                            <h3 class="cert-title">Mission ShakthiSAT — Moon Landing Day</h3>
+                            <p class="cert-issuer">Space Kidz India (with ISRO &amp; IN-SPACe)</p>
+                            <button type="button" class="btn btn-outline btn-sm cert-btn cert-open-btn">
+                                <i class="fa-regular fa-eye"></i> Preview Certificate
+                            </button>
+                        </div>
+                    </article>
 
                     <!-- Cert 5: Community Manager -->
-                    <div class="cert-card">
-                        <div class="cert-card-top">
-                            <span class="cert-badge"><i class="fa-solid fa-users"></i> Community Mgmt</span>
-                            <span class="cert-date">Sep 2023</span>
+                    <article class="cert-card cert-card-visual"
+                        data-cert-index="4"
+                        data-cert-src="../static/certificates/previews/certif_community_manager_2023.jpg"
+                        data-cert-title="Community Management"
+                        data-cert-issuer="Doritis (s/c Noos_Concept), Lomé — Sep 2023">
+                        <div class="cert-protected-media cert-thumb-wrapper" role="button" tabindex="0"
+                            aria-label="Preview Community Management Certificate">
+                            <img src="../static/certificates/previews/certif_community_manager_2023.jpg"
+                                alt="Community Management Attestation — Doritis" class="cert-img" draggable="false" loading="lazy">
+                            <div class="cert-watermark-layer" aria-hidden="true"></div>
+                            <div class="cert-shield-overlay" aria-hidden="true">
+                                <span class="cert-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                            </div>
+                            <div class="cert-print-notice" aria-hidden="true">Document protégé — Consultation uniquement</div>
                         </div>
-                        <h3 class="cert-title">Community Management</h3>
-                        <p class="cert-issuer">Doritis (s/c Noos_Concept), Lomé</p>
-                        <a href="../static/certificates/certif_community_manager_2023.pdf"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
-                            <i class="fa-regular fa-file-pdf"></i> View Certificate
-                        </a>
-                    </div>
+                        <div class="cert-card-body">
+                            <div class="cert-card-top">
+                                <span class="cert-badge"><i class="fa-solid fa-users"></i> Community Mgmt</span>
+                                <span class="cert-date">Sep 2023</span>
+                            </div>
+                            <h3 class="cert-title">Community Management</h3>
+                            <p class="cert-issuer">Doritis (s/c Noos_Concept), Lomé</p>
+                            <button type="button" class="btn btn-outline btn-sm cert-btn cert-open-btn">
+                                <i class="fa-regular fa-eye"></i> Preview Certificate
+                            </button>
+                        </div>
+                    </article>
 
                     <!-- Cert 6: Simplon.co & OIF -->
-                    <div class="cert-card">
-                        <div class="cert-card-top">
-                            <span class="cert-badge"><i class="fa-solid fa-code"></i> Full-Stack Dev</span>
-                            <span class="cert-date">2022</span>
+                    <article class="cert-card cert-card-visual"
+                        data-cert-index="5"
+                        data-cert-src="../static/certificates/previews/certif_simplon_oif_2022.jpg"
+                        data-cert-title="Web &amp; Mobile Web Development"
+                        data-cert-issuer="Simplon.co, OIF (D-CLIC) &amp; Energy Generation — 2022">
+                        <div class="cert-protected-media cert-thumb-wrapper" role="button" tabindex="0"
+                            aria-label="Preview Simplon.co &amp; OIF Certificate">
+                            <img src="../static/certificates/previews/certif_simplon_oif_2022.jpg"
+                                alt="Simplon.co &amp; OIF Web Development Certificate" class="cert-img" draggable="false" loading="lazy">
+                            <div class="cert-watermark-layer" aria-hidden="true"></div>
+                            <div class="cert-shield-overlay" aria-hidden="true">
+                                <span class="cert-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                            </div>
+                            <div class="cert-print-notice" aria-hidden="true">Document protégé — Consultation uniquement</div>
                         </div>
-                        <h3 class="cert-title">Web &amp; Mobile Web Development</h3>
-                        <p class="cert-issuer">Simplon.co, OIF (D-CLIC) &amp; Energy Generation</p>
-                        <a href="../static/certificates/certif_simplon_oif_2022.pdf"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
-                            <i class="fa-regular fa-file-pdf"></i> View Certificate
-                        </a>
-                    </div>
+                        <div class="cert-card-body">
+                            <div class="cert-card-top">
+                                <span class="cert-badge"><i class="fa-solid fa-code"></i> Full-Stack Dev</span>
+                                <span class="cert-date">2022</span>
+                            </div>
+                            <h3 class="cert-title">Web &amp; Mobile Web Development</h3>
+                            <p class="cert-issuer">Simplon.co, OIF (D-CLIC) &amp; Energy Generation</p>
+                            <button type="button" class="btn btn-outline btn-sm cert-btn cert-open-btn">
+                                <i class="fa-regular fa-eye"></i> Preview Certificate
+                            </button>
+                        </div>
+                    </article>
 
                     <!-- Cert 7: DIGIT+ -->
-                    <div class="cert-card">
-                        <div class="cert-card-top">
-                            <span class="cert-badge"><i class="fa-solid fa-laptop-code"></i> Web Dev</span>
-                            <span class="cert-date">Aug 2021</span>
+                    <article class="cert-card cert-card-visual"
+                        data-cert-index="6"
+                        data-cert-src="../static/certificates/previews/certif_digit_plus_2021.jpg"
+                        data-cert-title="Web Development (NTIC Pour Tous)"
+                        data-cert-issuer="DIGIT+ &amp; IITM, Lomé — Aug 2021">
+                        <div class="cert-protected-media cert-thumb-wrapper" role="button" tabindex="0"
+                            aria-label="Preview DIGIT+ Certificate">
+                            <img src="../static/certificates/previews/certif_digit_plus_2021.jpg"
+                                alt="DIGIT+ &amp; IITM Web Development Attestation" class="cert-img" draggable="false" loading="lazy">
+                            <div class="cert-watermark-layer" aria-hidden="true"></div>
+                            <div class="cert-shield-overlay" aria-hidden="true">
+                                <span class="cert-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                            </div>
+                            <div class="cert-print-notice" aria-hidden="true">Document protégé — Consultation uniquement</div>
                         </div>
-                        <h3 class="cert-title">Web Development (NTIC Pour Tous)</h3>
-                        <p class="cert-issuer">DIGIT+ &amp; IITM, Lomé</p>
-                        <a href="../static/certificates/certif_digit_plus_2021.pdf"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
-                            <i class="fa-regular fa-file-pdf"></i> View Certificate
-                        </a>
-                    </div>
+                        <div class="cert-card-body">
+                            <div class="cert-card-top">
+                                <span class="cert-badge"><i class="fa-solid fa-laptop-code"></i> Web Dev</span>
+                                <span class="cert-date">Aug 2021</span>
+                            </div>
+                            <h3 class="cert-title">Web Development (NTIC Pour Tous)</h3>
+                            <p class="cert-issuer">DIGIT+ &amp; IITM, Lomé</p>
+                            <button type="button" class="btn btn-outline btn-sm cert-btn cert-open-btn">
+                                <i class="fa-regular fa-eye"></i> Preview Certificate
+                            </button>
+                        </div>
+                    </article>
 
                     <!-- Cert 8: VHEG NGO Official Recognition -->
-                    <div class="cert-card">
-                        <div class="cert-card-top">
-                            <span class="cert-badge"><i class="fa-solid fa-landmark"></i> NGO Recognition</span>
-                            <span class="cert-date">Aug 2017</span>
+                    <article class="cert-card cert-card-visual"
+                        data-cert-index="7"
+                        data-cert-src="../static/certificates/previews/attestation_vheg_ong_2017.jpg"
+                        data-cert-title="Secretary-General — VHEG NGO (State Recognition)"
+                        data-cert-issuer="Ministère de la Planification du Développement, République Togolaise (N° 911/MPD/2017) — Aug 2017">
+                        <div class="cert-protected-media cert-thumb-wrapper" role="button" tabindex="0"
+                            aria-label="Preview VHEG NGO State Recognition Attestation">
+                            <img src="../static/certificates/previews/attestation_vheg_ong_2017.jpg"
+                                alt="VHEG NGO State Recognition Attestation" class="cert-img" draggable="false" loading="lazy">
+                            <div class="cert-watermark-layer" aria-hidden="true"></div>
+                            <div class="cert-shield-overlay" aria-hidden="true">
+                                <span class="cert-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Preview</span>
+                            </div>
+                            <div class="cert-print-notice" aria-hidden="true">Document protégé — Consultation uniquement</div>
                         </div>
-                        <h3 class="cert-title">Secretary-General — VHEG NGO (State Recognition)</h3>
-                        <p class="cert-issuer">Officially recognized as a Development NGO by the Togolese State in 2017 — Ministère de la Planification du Développement (N° 911/MPD/2017)</p>
-                        <a href="../static/certificates/attestation_vheg_ong_2017.pdf"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
-                            <i class="fa-regular fa-file-pdf"></i> View Official Attestation
-                        </a>
-                    </div>
+                        <div class="cert-card-body">
+                            <div class="cert-card-top">
+                                <span class="cert-badge"><i class="fa-solid fa-landmark"></i> NGO Recognition</span>
+                                <span class="cert-date">Aug 2017</span>
+                            </div>
+                            <h3 class="cert-title">Secretary-General — VHEG NGO (State Recognition)</h3>
+                            <p class="cert-issuer">Officially recognized as a Development NGO by the Togolese State in 2017 — Ministère de la Planification du Développement (N° 911/MPD/2017)</p>
+                            <button type="button" class="btn btn-outline btn-sm cert-btn cert-open-btn">
+                                <i class="fa-regular fa-eye"></i> Preview Attestation
+                            </button>
+                        </div>
+                    </article>
 
                 </div>
 
@@ -302,6 +426,53 @@
 
     </main>
 
+    <!-- Protected Lightbox Modal -->
+    <div id="certLightbox" class="cert-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+        <div class="cert-lightbox-backdrop"></div>
+        <div class="cert-lightbox-dialog">
+            <div class="cert-lightbox-header">
+                <div class="cert-lightbox-meta">
+                    <h3 id="lightboxTitle" class="cert-lightbox-title"></h3>
+                    <p id="lightboxIssuer" class="cert-lightbox-issuer"></p>
+                </div>
+                <div class="cert-lightbox-controls">
+                    <span class="cert-lightbox-counter" id="lightboxCounter">1 / 8</span>
+                    <button type="button" class="cert-lightbox-close" id="lightboxClose" aria-label="Close preview">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="cert-lightbox-body">
+                <button type="button" class="cert-lightbox-nav cert-lightbox-prev" id="lightboxPrev" aria-label="Previous certificate">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <div class="cert-protected-media cert-lightbox-stage">
+                    <img id="lightboxImg" src="" alt="" class="cert-img" draggable="false">
+                    <div class="cert-watermark-layer cert-watermark-lightbox" aria-hidden="true"></div>
+                    <div class="cert-shield-overlay" aria-hidden="true"></div>
+                    <div class="cert-print-notice" aria-hidden="true">Document protégé — Consultation uniquement (Akossiwa Augustine Zokpodo)</div>
+                </div>
+
+                <button type="button" class="cert-lightbox-nav cert-lightbox-next" id="lightboxNext" aria-label="Next certificate">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="cert-lightbox-footer">
+                <i class="fa-solid fa-lock"></i>
+                <span>CONSULTATION UNIQUEMENT – Akossiwa Augustine Zokpodo</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Subtle Protection Toast -->
+    <div id="certProtectToast" class="cert-protect-toast" role="status" aria-live="polite">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span>Document protégé — consultation uniquement.</span>
+    </div>
+
     <!-- Footer -->
     <footer class="footer">
         <div class="container footer-container">
@@ -334,6 +505,7 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
+            // Mobile Menu
             const mobileToggle = document.querySelector('.mobile-toggle');
             const navMenu = document.querySelector('.nav-menu');
 
@@ -342,6 +514,7 @@
                 navMenu.classList.toggle('active');
             });
 
+            // Resume Dropdown Toggle
             const resumeDropdown = document.querySelector('.resume-dropdown');
             const resumeToggle = document.querySelector('.resume-dropdown-toggle');
             if (resumeDropdown && resumeToggle) {
@@ -361,6 +534,147 @@
                     mobileToggle.classList.remove('active');
                     navMenu.classList.remove('active');
                 });
+            });
+
+            // --- Protected Certificate Lightbox & Anti-Copy / Anti-Download Safeguards ---
+            const certCards = Array.from(document.querySelectorAll('.cert-card-visual'));
+            const lightbox = document.getElementById('certLightbox');
+            const lightboxBackdrop = lightbox.querySelector('.cert-lightbox-backdrop');
+            const lightboxImg = document.getElementById('lightboxImg');
+            const lightboxTitle = document.getElementById('lightboxTitle');
+            const lightboxIssuer = document.getElementById('lightboxIssuer');
+            const lightboxCounter = document.getElementById('lightboxCounter');
+            const lightboxClose = document.getElementById('lightboxClose');
+            const lightboxPrev = document.getElementById('lightboxPrev');
+            const lightboxNext = document.getElementById('lightboxNext');
+            const protectToast = document.getElementById('certProtectToast');
+
+            let currentIndex = 0;
+            let toastTimer = null;
+
+            function showProtectToast(message) {
+                if (!protectToast) return;
+                if (message) {
+                    const span = protectToast.querySelector('span');
+                    if (span) span.textContent = message;
+                }
+                protectToast.classList.add('visible');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => {
+                    protectToast.classList.remove('visible');
+                }, 2600);
+            }
+
+            function renderLightbox(index) {
+                if (!certCards.length) return;
+                currentIndex = (index + certCards.length) % certCards.length;
+                const card = certCards[currentIndex];
+                lightboxImg.src = card.dataset.certSrc;
+                lightboxImg.alt = card.dataset.certTitle;
+                lightboxTitle.textContent = card.dataset.certTitle;
+                lightboxIssuer.textContent = card.dataset.certIssuer;
+                lightboxCounter.textContent = `${currentIndex + 1} / ${certCards.length}`;
+            }
+
+            function openLightbox(index) {
+                renderLightbox(index);
+                lightbox.hidden = false;
+                document.body.classList.add('lightbox-open');
+                lightboxClose.focus();
+            }
+
+            function closeLightbox() {
+                lightbox.hidden = true;
+                document.body.classList.remove('lightbox-open');
+                lightboxImg.removeAttribute('src');
+            }
+
+            certCards.forEach((card, idx) => {
+                const thumb = card.querySelector('.cert-thumb-wrapper');
+                const openBtn = card.querySelector('.cert-open-btn');
+
+                if (thumb) {
+                    thumb.addEventListener('click', () => openLightbox(idx));
+                    thumb.addEventListener('keydown', (e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            openLightbox(idx);
+                        }
+                    });
+                }
+                if (openBtn) {
+                    openBtn.addEventListener('click', () => openLightbox(idx));
+                }
+            });
+
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightboxBackdrop.addEventListener('click', closeLightbox);
+            lightboxPrev.addEventListener('click', () => renderLightbox(currentIndex - 1));
+            lightboxNext.addEventListener('click', () => renderLightbox(currentIndex + 1));
+
+            // Layer 2: Block right-click, drag, copy, and selection on all certificate containers & lightbox
+            const protectedZones = document.querySelectorAll('.cert-protected-media, #certLightbox');
+            protectedZones.forEach((zone) => {
+                zone.addEventListener('contextmenu', (e) => {
+                    e.preventDefault();
+                    showProtectToast('Clic droit désactivé — consultation uniquement.');
+                });
+                zone.addEventListener('dragstart', (e) => e.preventDefault());
+                zone.addEventListener('selectstart', (e) => e.preventDefault());
+                zone.addEventListener('copy', (e) => {
+                    e.preventDefault();
+                    showProtectToast('Copie désactivée sur les certificats.');
+                });
+            });
+
+            // Layer 4a: Deter Ctrl+S, Ctrl+P, Ctrl+U (and Cmd equivalents) + PrintScreen
+            document.addEventListener('keydown', (e) => {
+                if (!lightbox.hidden) {
+                    if (e.key === 'Escape') {
+                        closeLightbox();
+                        return;
+                    }
+                    if (e.key === 'ArrowLeft') {
+                        renderLightbox(currentIndex - 1);
+                        return;
+                    }
+                    if (e.key === 'ArrowRight') {
+                        renderLightbox(currentIndex + 1);
+                        return;
+                    }
+                }
+
+                const key = (e.key || '').toLowerCase();
+                if ((e.ctrlKey || e.metaKey) && (key === 's' || key === 'p' || key === 'u')) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    showProtectToast('Raccourci bloqué — document protégé.');
+                    return;
+                }
+
+                if (e.key === 'PrintScreen') {
+                    document.body.classList.add('cert-window-blurred');
+                    showProtectToast('Capture dissuadée — document protégé.');
+                    setTimeout(() => {
+                        if (document.hasFocus()) {
+                            document.body.classList.remove('cert-window-blurred');
+                        }
+                    }, 1200);
+                }
+            }, true);
+
+            // Layer 4b: Smooth temporary blur when window loses focus or tab becomes hidden
+            const applyFocusBlur = () => document.body.classList.add('cert-window-blurred');
+            const removeFocusBlur = () => document.body.classList.remove('cert-window-blurred');
+
+            window.addEventListener('blur', applyFocusBlur);
+            window.addEventListener('focus', removeFocusBlur);
+            document.addEventListener('visibilitychange', () => {
+                if (document.hidden) {
+                    applyFocusBlur();
+                } else {
+                    removeFocusBlur();
+                }
             });
         });
     </script>
