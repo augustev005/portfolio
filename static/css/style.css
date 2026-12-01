@@ -122,6 +122,81 @@ h6 {
     display: none;
 }
 
+/* Resume EN/FR Dropdown */
+.resume-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.resume-dropdown-toggle .dropdown-caret {
+    font-size: 0.7rem;
+    transition: transform 0.2s ease;
+}
+
+.resume-dropdown:hover .dropdown-caret,
+.resume-dropdown.open .dropdown-caret {
+    transform: rotate(180deg);
+}
+
+.resume-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    min-width: 185px;
+    background: rgba(18, 15, 26, 0.96);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--purple-border);
+    border-radius: 14px;
+    padding: 8px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    transition: var(--transition-smooth);
+    z-index: 1200;
+}
+
+.resume-dropdown::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    height: 12px;
+}
+
+.resume-dropdown:hover .resume-dropdown-menu,
+.resume-dropdown:focus-within .resume-dropdown-menu,
+.resume-dropdown.open .resume-dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.resume-dropdown-menu a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.resume-dropdown-menu a i {
+    color: var(--accent-hover);
+}
+
+.resume-dropdown-menu a:hover {
+    background: rgba(157, 78, 221, 0.16);
+    color: var(--text-primary);
+}
+
 .btn-primary {
     background-color: var(--accent-color);
     color: var(--text-primary);
@@ -206,8 +281,14 @@ h6 {
     color: var(--text-secondary);
 }
 
-.nav-link:hover {
+.nav-link:hover,
+.nav-link.active {
     color: var(--text-primary);
+}
+
+.nav-link.active {
+    color: var(--accent-hover);
+    font-weight: 600;
 }
 
 .mobile-toggle {
@@ -656,6 +737,71 @@ section {
 }
 
 /* Education & Certifications Section */
+.page-hero {
+    padding-top: 150px;
+    padding-bottom: 64px;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--accent-hover);
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.back-link:hover {
+    transform: translateX(-4px);
+    color: var(--text-primary);
+}
+
+.page-hero-title {
+    font-size: 3rem;
+    margin-bottom: 18px;
+}
+
+.page-hero-desc {
+    color: var(--text-secondary);
+    font-size: 1.12rem;
+    max-width: 720px;
+    line-height: 1.65;
+}
+
+.diplomas-cta-box {
+    background: rgba(18, 15, 26, 0.55);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(157, 78, 221, 0.3);
+    border-radius: 24px;
+    padding: 44px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    box-shadow: 0 15px 40px rgba(157, 78, 221, 0.08);
+}
+
+.diplomas-cta-content {
+    max-width: 680px;
+}
+
+.diplomas-cta-desc {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.65;
+}
+
+.diplomas-cta-desc strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.diplomas-cta-action {
+    flex-shrink: 0;
+}
+
 .subsection-title {
     font-size: 1.35rem;
     color: var(--text-primary);
@@ -1307,6 +1453,26 @@ textarea.form-control {
     .certs-grid,
     .community-grid {
         grid-template-columns: 1fr;
+    }
+
+    .page-hero {
+        padding-top: 120px;
+        padding-bottom: 44px;
+    }
+
+    .page-hero-title {
+        font-size: 2.25rem;
+    }
+
+    .diplomas-cta-box {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 32px 24px;
+    }
+
+    .diplomas-cta-action,
+    .diplomas-cta-action .btn {
+        width: 100%;
     }
 
     .nav-right {

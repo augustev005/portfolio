@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diplomas &amp; Certifications | Akossiwa Augustine ZOKPODO</title>
+    <meta name="description"
+        content="Official diplomas, verified certifications, NGO accreditations, and academic programs of Akossiwa Augustine ZOKPODO.">
+
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Diplomas &amp; Certifications | Akossiwa Augustine ZOKPODO">
+    <meta property="og:description"
+        content="Verified credentials across software development, AI, cybersecurity, digital marketing, child protection, aerospace, and NGO leadership.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/mon_logo_AGOS.png') }}">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="{{ url_for('index') }}" class="logo">agoscreate</a>
+            <nav class="nav-menu">
+                <a href="{{ url_for('index') }}#about" class="nav-link">About</a>
+                <a href="{{ url_for('index') }}#skills" class="nav-link">Skills</a>
+                <a href="{{ url_for('index') }}#experience" class="nav-link">Experience</a>
+                <a href="{{ url_for('diplomas') }}" class="nav-link active">Diplomas</a>
+                <a href="{{ url_for('index') }}#community" class="nav-link">Community</a>
+                <a href="{{ url_for('index') }}#articles" class="nav-link">Articles</a>
+                <a href="{{ url_for('index') }}#services" class="nav-link">Services</a>
+                <a href="{{ url_for('index') }}#contact" class="nav-link">Contact</a>
+                <a href="{{ url_for('static', filename='CV_Akossiwa_Zokpodo.pdf') }}" target="_blank"
+                    rel="noopener noreferrer" class="nav-link mobile-only-link">Resume — English (PDF)</a>
+                <a href="{{ url_for('static', filename='CV_Akossiwa_Zokpodo_FR.pdf') }}" target="_blank"
+                    rel="noopener noreferrer" class="nav-link mobile-only-link">CV — Français (PDF)</a>
+            </nav>
+            <div class="nav-right">
+                <div class="resume-dropdown">
+                    <button type="button" class="btn btn-outline btn-sm btn-icon resume-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+                        <i class="fa-regular fa-file-pdf"></i> Resume <i class="fa-solid fa-chevron-down dropdown-caret"></i>
+                    </button>
+                    <div class="resume-dropdown-menu">
+                        <a href="{{ url_for('static', filename='CV_Akossiwa_Zokpodo.pdf') }}" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-regular fa-file-pdf"></i> English (PDF)
+                        </a>
+                        <a href="{{ url_for('static', filename='CV_Akossiwa_Zokpodo_FR.pdf') }}" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-regular fa-file-pdf"></i> Français (PDF)
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <a href="{{ url_for('index') }}" class="back-link">
+                    <i class="fa-solid fa-arrow-left"></i> Back to Portfolio
+                </a>
+                <h1 class="hero-title page-hero-title">
+                    Diplomas &amp; <span class="text-glow-purple">Certifications</span>
+                </h1>
+                <p class="page-hero-desc">
+                    Verified certificates, academic training, and official recognitions across software development,
+                    artificial intelligence, cybersecurity, digital marketing, child protection, aerospace, and NGO leadership.
+                </p>
+            </div>
+        </section>
+
+        <!-- Verified Certificates & Official Documents -->
+        <section class="certifications-section">
+            <div class="container">
+
+                <h2 class="subsection-title"><i class="fa-solid fa-certificate"></i> Official Certificates &amp; Attestations</h2>
+                <div class="certs-grid">
+
+                    <!-- Cert 1: UNODC -->
+                    <div class="cert-card">
+                        <div class="cert-card-top">
+                            <span class="cert-badge"><i class="fa-solid fa-scale-balanced"></i> Child Protection</span>
+                            <span class="cert-date">Nov 2026</span>
+                        </div>
+                        <h3 class="cert-title">Justice for Children in the Context of Counter-terrorism</h3>
+                        <p class="cert-issuer">United Nations Office on Drugs and Crime (UNODC / END VAC / SPARK)</p>
+                        <a href="{{ url_for('static', filename='certificates/certif_unodc_justice_for_children_2026.pdf') }}"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
+                            <i class="fa-regular fa-file-pdf"></i> View Certificate
+                        </a>
+                    </div>
+
+                    <!-- Cert 2: FORCE-N Marketing Digital -->
+                    <div class="cert-card">
+                        <div class="cert-card-top">
+                            <span class="cert-badge"><i class="fa-solid fa-bullhorn"></i> Digital Marketing</span>
+                            <span class="cert-date">Nov 2026</span>
+                        </div>
+                        <h3 class="cert-title">Certificat en Marketing Digital</h3>
+                        <p class="cert-issuer">Programme FORCE-N, Benin Excellence &amp; Mastercard Foundation</p>
+                        <a href="{{ url_for('static', filename='certificates/certif_force_n_marketing_digital_2026.pdf') }}"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
+                            <i class="fa-regular fa-file-pdf"></i> View Certificate
+                        </a>
+                    </div>
+
+                    <!-- Cert 3: Club EBIOS / ANSSI -->
+                    <div class="cert-card">
+                        <div class="cert-card-top">
+                            <span class="cert-badge"><i class="fa-solid fa-shield-halved"></i> Cybersecurity</span>
+                            <span class="cert-date">Nov 2025</span>
+                        </div>
+                        <h3 class="cert-title">Introduction to EBIOS Risk Manager</h3>
+                        <p class="cert-issuer">Club EBIOS &amp; ANSSI (France)</p>
+                        <a href="{{ url_for('static', filename='certificates/certif_club_ebios_2025.pdf') }}"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
+                            <i class="fa-regular fa-file-pdf"></i> View Certificate
+                        </a>
+                    </div>
+
+                    <!-- Cert 4: Mission ShakthiSAT -->
+                    <div class="cert-card">
+                        <div class="cert-card-top">
+                            <span class="cert-badge"><i class="fa-solid fa-rocket"></i> Aerospace</span>
+                            <span class="cert-date">2025 – 2026</span>
+                        </div>
+                        <h3 class="cert-title">Mission ShakthiSAT — Moon Landing Day</h3>
+                        <p class="cert-issuer">Space Kidz India (with ISRO &amp; IN-SPACe)</p>
+                        <a href="{{ url_for('static', filename='certificates/certif_shakthisat_2025.png') }}"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
+                            <i class="fa-regular fa-image"></i> View Certificate
+                        </a>
+                    </div>
+
+                    <!-- Cert 5: Community Manager -->
+                    <div class="cert-card">
+                        <div class="cert-card-top">
+                            <span class="cert-badge"><i class="fa-solid fa-users"></i> Community Mgmt</span>
+                            <span class="cert-date">Sep 2023</span>
+                        </div>
+                        <h3 class="cert-title">Community Management</h3>
+                        <p class="cert-issuer">Doritis (s/c Noos_Concept), Lomé</p>
+                        <a href="{{ url_for('static', filename='certificates/certif_community_manager_2023.pdf') }}"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
+                            <i class="fa-regular fa-file-pdf"></i> View Certificate
+                        </a>
+                    </div>
+
+                    <!-- Cert 6: Simplon.co & OIF -->
+                    <div class="cert-card">
+                        <div class="cert-card-top">
+                            <span class="cert-badge"><i class="fa-solid fa-code"></i> Full-Stack Dev</span>
+                            <span class="cert-date">2022</span>
+                        </div>
+                        <h3 class="cert-title">Web &amp; Mobile Web Development</h3>
+                        <p class="cert-issuer">Simplon.co, OIF (D-CLIC) &amp; Energy Generation</p>
+                        <a href="{{ url_for('static', filename='certificates/certif_simplon_oif_2022.pdf') }}"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
+                            <i class="fa-regular fa-file-pdf"></i> View Certificate
+                        </a>
+                    </div>
+
+                    <!-- Cert 7: DIGIT+ -->
+                    <div class="cert-card">
+                        <div class="cert-card-top">
+                            <span class="cert-badge"><i class="fa-solid fa-laptop-code"></i> Web Dev</span>
+                            <span class="cert-date">Aug 2021</span>
+                        </div>
+                        <h3 class="cert-title">Web Development (NTIC Pour Tous)</h3>
+                        <p class="cert-issuer">DIGIT+ &amp; IITM, Lomé</p>
+                        <a href="{{ url_for('static', filename='certificates/certif_digit_plus_2021.pdf') }}"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
+                            <i class="fa-regular fa-file-pdf"></i> View Certificate
+                        </a>
+                    </div>
+
+                    <!-- Cert 8: VHEG NGO Official Recognition -->
+                    <div class="cert-card">
+                        <div class="cert-card-top">
+                            <span class="cert-badge"><i class="fa-solid fa-landmark"></i> NGO Recognition</span>
+                            <span class="cert-date">Aug 2017</span>
+                        </div>
+                        <h3 class="cert-title">Secretary-General — VHEG NGO (State Recognition)</h3>
+                        <p class="cert-issuer">Officially recognized as a Development NGO by the Togolese State in 2017 — Ministère de la Planification du Développement (N° 911/MPD/2017)</p>
+                        <a href="{{ url_for('static', filename='certificates/attestation_vheg_ong_2017.pdf') }}"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
+                            <i class="fa-regular fa-file-pdf"></i> View Official Attestation
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Education & Additional Training Grid -->
+                <div class="education-columns">
+                    <div class="education-box">
+                        <h2 class="subsection-title"><i class="fa-solid fa-graduation-cap"></i> Academic &amp; Online Programs</h2>
+                        <ul class="edu-list">
+                            <li>
+                                <div class="edu-info">
+                                    <strong>Marketing Digital</strong>
+                                    <span>Numeric University Cheikh Hamidou Kane / FORCE-N</span>
+                                </div>
+                                <span class="edu-year">2026</span>
+                            </li>
+                            <li>
+                                <div class="edu-info">
+                                    <strong>Machine Learning x AI</strong>
+                                    <span>Coursera</span>
+                                </div>
+                                <span class="edu-year">2026</span>
+                            </li>
+                            <li>
+                                <div class="edu-info">
+                                    <strong>Python Programming</strong>
+                                    <span>OpenClassrooms</span>
+                                </div>
+                                <span class="edu-year">Since 2025</span>
+                            </li>
+                            <li>
+                                <div class="edu-info">
+                                    <strong>English Proficiency</strong>
+                                    <span>BITL</span>
+                                </div>
+                                <span class="edu-year">2021 – 2022</span>
+                            </li>
+                            <li>
+                                <div class="edu-info">
+                                    <strong>Chemistry</strong>
+                                    <span>University of Lomé</span>
+                                </div>
+                                <span class="edu-year">2020 – 2022</span>
+                            </li>
+                            <li>
+                                <div class="edu-info">
+                                    <strong>Microsoft Office Suite</strong>
+                                    <span>JLD</span>
+                                </div>
+                                <span class="edu-year">Oct 2020</span>
+                            </li>
+                            <li>
+                                <div class="edu-info">
+                                    <strong>Advanced Flutter Course</strong>
+                                    <span>Udemy</span>
+                                </div>
+                                <span class="edu-year">Mar 2020</span>
+                            </li>
+                            <li>
+                                <div class="edu-info">
+                                    <strong>Scientific Baccalaureate (Series D)</strong>
+                                    <span>Office du Baccalauréat, Lomé</span>
+                                </div>
+                                <span class="edu-year">2020</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="education-box">
+                        <h2 class="subsection-title"><i class="fa-solid fa-compass"></i> Additional Training</h2>
+                        <ul class="edu-list">
+                            <li>
+                                <div class="edu-info">
+                                    <strong>Aerospace (ShakthiSAT Mission)</strong>
+                                    <span>Space Kidz India International Mission</span>
+                                </div>
+                                <span class="edu-year">2025 – 2026</span>
+                            </li>
+                            <li>
+                                <div class="edu-info">
+                                    <strong>Therapeutic Engineering</strong>
+                                    <span>Ongoing Specialization</span>
+                                </div>
+                                <span class="edu-year">Since 2025</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <a href="{{ url_for('index') }}" class="logo footer-logo">agoscreate</a>
+            <p class="copyright">© 2026 AGOSCREATE. ALL RIGHTS RESERVED.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/akossiwa-agossi-augustine-z-b10b22236" class="social-link" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="{{ social.github }}" class="social-link" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="{{ social.twitter }}" class="social-link" target="_blank" rel="noopener noreferrer"
+                    aria-label="Twitter / X">
+                    <i class="fa-brands fa-x-twitter"></i> Twitter
+                </a>
+                <a href="{{ social.facebook }}" class="social-link" target="_blank" rel="noopener noreferrer"
+                    aria-label="Facebook">
+                    <i class="fa-brands fa-facebook"></i> Facebook
+                </a>
+                <a href="{{ social.instagram }}" class="social-link" target="_blank" rel="noopener noreferrer"
+                    aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileToggle = document.querySelector('.mobile-toggle');
+            const navMenu = document.querySelector('.nav-menu');
+
+            mobileToggle.addEventListener('click', () => {
+                mobileToggle.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+
+            const resumeDropdown = document.querySelector('.resume-dropdown');
+            const resumeToggle = document.querySelector('.resume-dropdown-toggle');
+            if (resumeDropdown && resumeToggle) {
+                resumeToggle.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const isOpen = resumeDropdown.classList.toggle('open');
+                    resumeToggle.setAttribute('aria-expanded', String(isOpen));
+                });
+                document.addEventListener('click', () => {
+                    resumeDropdown.classList.remove('open');
+                    resumeToggle.setAttribute('aria-expanded', 'false');
+                });
+            }
+
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileToggle.classList.remove('active');
+                    navMenu.classList.remove('active');
+                });
+            });
+        });
+    </script>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-btn-group">
+        <a href="https://wa.me/22891453651" target="_blank" rel="noopener noreferrer" class="floating-btn whatsapp-btn"
+            aria-label="Chat on WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="tooltip">Chat on WhatsApp</span>
+        </a>
+    </div>
+
+</body>
+
+</html>

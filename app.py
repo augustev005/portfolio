@@ -201,6 +201,10 @@ def healthz():
 def index():
     return render_template('index.html', social=SOCIAL_LINKS)
 
+@app.route('/diplomas/')
+def diplomas():
+    return render_template('diplomas.html', social=SOCIAL_LINKS)
+
 @app.route('/send-message', methods=['GET', 'POST'])
 def send_message():
     if request.method == 'GET':

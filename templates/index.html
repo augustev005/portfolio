@@ -39,19 +39,30 @@
                 <a href="#about" class="nav-link">About</a>
                 <a href="#skills" class="nav-link">Skills</a>
                 <a href="#experience" class="nav-link">Experience</a>
-                <a href="#diplomas" class="nav-link">Diplomas</a>
+                <a href="{{ url_for('diplomas') }}" class="nav-link">Diplomas</a>
                 <a href="#community" class="nav-link">Community</a>
                 <a href="#articles" class="nav-link">Articles</a>
                 <a href="#services" class="nav-link">Services</a>
                 <a href="#contact" class="nav-link">Contact</a>
                 <a href="{{ url_for('static', filename='CV_Akossiwa_Zokpodo.pdf') }}" target="_blank"
-                    rel="noopener noreferrer" class="nav-link mobile-only-link">Resume (PDF)</a>
+                    rel="noopener noreferrer" class="nav-link mobile-only-link">Resume — English (PDF)</a>
+                <a href="{{ url_for('static', filename='CV_Akossiwa_Zokpodo_FR.pdf') }}" target="_blank"
+                    rel="noopener noreferrer" class="nav-link mobile-only-link">CV — Français (PDF)</a>
             </nav>
             <div class="nav-right">
-                <a href="{{ url_for('static', filename='CV_Akossiwa_Zokpodo.pdf') }}" target="_blank"
-                    rel="noopener noreferrer" class="btn btn-outline btn-sm btn-icon">
-                    <i class="fa-regular fa-file-pdf"></i> Resume
-                </a>
+                <div class="resume-dropdown">
+                    <button type="button" class="btn btn-outline btn-sm btn-icon resume-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+                        <i class="fa-regular fa-file-pdf"></i> Resume <i class="fa-solid fa-chevron-down dropdown-caret"></i>
+                    </button>
+                    <div class="resume-dropdown-menu">
+                        <a href="{{ url_for('static', filename='CV_Akossiwa_Zokpodo.pdf') }}" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-regular fa-file-pdf"></i> English (PDF)
+                        </a>
+                        <a href="{{ url_for('static', filename='CV_Akossiwa_Zokpodo_FR.pdf') }}" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-regular fa-file-pdf"></i> Français (PDF)
+                        </a>
+                    </div>
+                </div>
             </div>
             <!-- Mobile Menu Toggle -->
             <button class="mobile-toggle" aria-label="Toggle navigation">
@@ -91,7 +102,11 @@
                         <a href="#services" class="btn btn-primary">View My Work</a>
                         <a href="{{ url_for('static', filename='CV_Akossiwa_Zokpodo.pdf') }}" target="_blank"
                             rel="noopener noreferrer" class="btn btn-outline btn-icon">
-                            <i class="fa-regular fa-file-pdf"></i> View Resume
+                            <i class="fa-regular fa-file-pdf"></i> CV (EN)
+                        </a>
+                        <a href="{{ url_for('static', filename='CV_Akossiwa_Zokpodo_FR.pdf') }}" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-outline btn-icon">
+                            <i class="fa-regular fa-file-pdf"></i> CV (FR)
                         </a>
                         <a href="#contact" class="btn btn-text">Get in Touch</a>
                     </div>
@@ -114,7 +129,8 @@
                         <p>
                             Combining rigorous academic training with a strong culture of continuous learning,
                             I bring together skills in web development, graphic &amp; UI/UX design, digital
-                            communication, and expertise in artificial intelligence technologies (generative and cognitive).
+                            communication, and expertise in artificial intelligence technologies (generative and
+                            cognitive).
                         </p>
                         <p>
                             Convinced that technology should protect and empower the most vulnerable, I actively
@@ -123,7 +139,8 @@
                         </p>
                         <p>
                             My curiosity also spans cybersecurity, digital governance, African culture and ancestral
-                            heritage, as well as cognitive science and neuroscience. Highly organized with a collaborative
+                            heritage, as well as cognitive science and neuroscience. Highly organized with a
+                            collaborative
                             mindset, I seamlessly adapt to demanding and fast-paced environments to create solutions
                             with a lasting impact.
                         </p>
@@ -338,7 +355,9 @@
                             <span class="timeline-date">Lomé, Togo | 2017 – Present</span>
                         </div>
                         <p class="timeline-desc">
-                            Long-term NGO leadership, volunteer mobilization, community service, and digital outreach.
+                            Secretary-General of VHEG NGO (officially recognized as a Development NGO by the Togolese
+                            State in 2017 — N° 911/MPD/2017), leading organizational coordination, volunteer
+                            mobilization, community service, and digital outreach.
                         </p>
                     </div>
 
@@ -430,178 +449,27 @@
             </div>
         </section>
 
-        <!-- Diplomas, Education & Certifications Section -->
+        <!-- Diplomas & Certifications Highlight Section -->
         <section id="diplomas" class="certifications-section">
             <div class="container">
-                <div class="section-header-center">
-                    <h2 class="section-title center">Diplomas &amp; Certifications</h2>
-                    <p class="section-subtitle">
-                        Official diplomas, verified certificates, and continuous training across software engineering,
-                        AI, cybersecurity, digital marketing, and aerospace.
-                    </p>
-                </div>
-
-                <!-- Verified Diplomas & Certificates with Document Links -->
-                <h3 class="subsection-title"><i class="fa-solid fa-certificate"></i> Official Diplomas &amp; Certificates</h3>
-                <div class="certs-grid">
-
-                    <!-- Cert 1: Club EBIOS / ANSSI -->
-                    <div class="cert-card">
-                        <div class="cert-card-top">
-                            <span class="cert-badge"><i class="fa-solid fa-shield-halved"></i> Cybersecurity</span>
-                            <span class="cert-date">Nov 2025</span>
-                        </div>
-                        <h4 class="cert-title">Introduction to EBIOS Risk Manager</h4>
-                        <p class="cert-issuer">Club EBIOS &amp; ANSSI (France)</p>
-                        <a href="{{ url_for('static', filename='certificates/certif_club_ebios_2025.pdf') }}"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
-                            <i class="fa-regular fa-file-pdf"></i> View Certificate
+                <div class="diplomas-cta-box">
+                    <div class="diplomas-cta-content">
+                        <span class="cert-badge"><i class="fa-solid fa-award"></i> Verified Credentials</span>
+                        <h2 class="section-title" style="margin-top: 14px; margin-bottom: 14px;">Diplomas &amp;
+                            Certifications</h2>
+                        <p class="diplomas-cta-desc">
+                            Explore my official certificates, academic programs, and NGO accreditations — including
+                            <strong>UNODC</strong>, <strong>FORCE-N / Mastercard Foundation</strong>,
+                            <strong>Club EBIOS / ANSSI</strong>, <strong>Mission ShakthiSAT (Space Kidz India)</strong>,
+                            <strong>Simplon.co &amp; OIF</strong>, and more.
+                        </p>
+                    </div>
+                    <div class="diplomas-cta-action">
+                        <a href="{{ url_for('diplomas') }}" class="btn btn-primary btn-icon">
+                            <i class="fa-solid fa-graduation-cap"></i> View All Diplomas
                         </a>
-                    </div>
-
-                    <!-- Cert 2: Mission ShakthiSAT -->
-                    <div class="cert-card">
-                        <div class="cert-card-top">
-                            <span class="cert-badge"><i class="fa-solid fa-rocket"></i> Aerospace</span>
-                            <span class="cert-date">2025 – 2026</span>
-                        </div>
-                        <h4 class="cert-title">Mission ShakthiSAT — Moon Landing Day</h4>
-                        <p class="cert-issuer">Space Kidz India (with ISRO &amp; IN-SPACe)</p>
-                        <a href="{{ url_for('static', filename='certificates/certif_shakthisat_2025.png') }}"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
-                            <i class="fa-regular fa-image"></i> View Certificate
-                        </a>
-                    </div>
-
-                    <!-- Cert 3: Community Manager -->
-                    <div class="cert-card">
-                        <div class="cert-card-top">
-                            <span class="cert-badge"><i class="fa-solid fa-bullhorn"></i> Digital Marketing</span>
-                            <span class="cert-date">Sep 2023</span>
-                        </div>
-                        <h4 class="cert-title">Community Management</h4>
-                        <p class="cert-issuer">Doritis (s/c Noos_Concept), Lomé</p>
-                        <a href="{{ url_for('static', filename='certificates/certif_community_manager_2023.pdf') }}"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
-                            <i class="fa-regular fa-file-pdf"></i> View Certificate
-                        </a>
-                    </div>
-
-                    <!-- Cert 4: Simplon.co & OIF -->
-                    <div class="cert-card">
-                        <div class="cert-card-top">
-                            <span class="cert-badge"><i class="fa-solid fa-code"></i> Full-Stack Dev</span>
-                            <span class="cert-date">2022</span>
-                        </div>
-                        <h4 class="cert-title">Web &amp; Mobile Web Development</h4>
-                        <p class="cert-issuer">Simplon.co, OIF (D-CLIC) &amp; Energy Generation</p>
-                        <a href="{{ url_for('static', filename='certificates/certif_simplon_oif_2022.pdf') }}"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
-                            <i class="fa-regular fa-file-pdf"></i> View Certificate
-                        </a>
-                    </div>
-
-                    <!-- Cert 5: DIGIT+ -->
-                    <div class="cert-card">
-                        <div class="cert-card-top">
-                            <span class="cert-badge"><i class="fa-solid fa-laptop-code"></i> Web Dev</span>
-                            <span class="cert-date">Aug 2021</span>
-                        </div>
-                        <h4 class="cert-title">Web Development (NTIC Pour Tous)</h4>
-                        <p class="cert-issuer">DIGIT+ &amp; IITM, Lomé</p>
-                        <a href="{{ url_for('static', filename='certificates/certif_digit_plus_2021.pdf') }}"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm cert-btn">
-                            <i class="fa-regular fa-file-pdf"></i> View Certificate
-                        </a>
-                    </div>
-
-                </div>
-
-                <!-- Education & Additional Training Grid -->
-                <div class="education-columns">
-                    <div class="education-box">
-                        <h3 class="subsection-title"><i class="fa-solid fa-graduation-cap"></i> Academic &amp; Online Programs</h3>
-                        <ul class="edu-list">
-                            <li>
-                                <div class="edu-info">
-                                    <strong>Marketing Digital</strong>
-                                    <span>Numeric University Cheikh Hamidou Kane</span>
-                                </div>
-                                <span class="edu-year">2026</span>
-                            </li>
-                            <li>
-                                <div class="edu-info">
-                                    <strong>Machine Learning x AI</strong>
-                                    <span>Coursera</span>
-                                </div>
-                                <span class="edu-year">2026</span>
-                            </li>
-                            <li>
-                                <div class="edu-info">
-                                    <strong>Python Programming</strong>
-                                    <span>OpenClassrooms</span>
-                                </div>
-                                <span class="edu-year">Since 2025</span>
-                            </li>
-                            <li>
-                                <div class="edu-info">
-                                    <strong>English Proficiency</strong>
-                                    <span>BITL</span>
-                                </div>
-                                <span class="edu-year">2021 – 2022</span>
-                            </li>
-                            <li>
-                                <div class="edu-info">
-                                    <strong>Chemistry</strong>
-                                    <span>University of Lomé</span>
-                                </div>
-                                <span class="edu-year">2020 – 2022</span>
-                            </li>
-                            <li>
-                                <div class="edu-info">
-                                    <strong>Microsoft Office Suite</strong>
-                                    <span>JLD</span>
-                                </div>
-                                <span class="edu-year">Oct 2020</span>
-                            </li>
-                            <li>
-                                <div class="edu-info">
-                                    <strong>Advanced Flutter Course</strong>
-                                    <span>Udemy</span>
-                                </div>
-                                <span class="edu-year">Mar 2020</span>
-                            </li>
-                            <li>
-                                <div class="edu-info">
-                                    <strong>Scientific Baccalaureate (Series D)</strong>
-                                    <span>Office du Baccalauréat, Lomé</span>
-                                </div>
-                                <span class="edu-year">2020</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="education-box">
-                        <h3 class="subsection-title"><i class="fa-solid fa-compass"></i> Additional Training</h3>
-                        <ul class="edu-list">
-                            <li>
-                                <div class="edu-info">
-                                    <strong>Aerospace (ShakthiSAT Mission)</strong>
-                                    <span>Space Kidz India International Mission</span>
-                                </div>
-                                <span class="edu-year">2025 – 2026</span>
-                            </li>
-                            <li>
-                                <div class="edu-info">
-                                    <strong>Therapeutic Engineering</strong>
-                                    <span>Ongoing Specialization</span>
-                                </div>
-                                <span class="edu-year">Since 2025</span>
-                            </li>
-                        </ul>
                     </div>
                 </div>
-
             </div>
         </section>
 
@@ -619,18 +487,21 @@
                     <span class="cause-pill"><i class="fa-solid fa-heart"></i> Women’s Empowerment</span>
                     <span class="cause-pill"><i class="fa-solid fa-hands-holding-child"></i> Orphaned Children</span>
                     <span class="cause-pill"><i class="fa-solid fa-house-chimney-heart"></i> Homelessness Support</span>
-                    <span class="cause-pill"><i class="fa-solid fa-hand-holding-medical"></i> Sickle Cell Patients</span>
+                    <span class="cause-pill"><i class="fa-solid fa-hand-holding-medical"></i> Sickle Cell
+                        Patients</span>
                     <span class="cause-pill"><i class="fa-solid fa-people-group"></i> Community Service</span>
                 </div>
 
                 <div class="community-grid">
                     <div class="community-card">
                         <h3 class="community-org">VHEG NGO</h3>
-                        <p class="community-role">Secretary-General, Volunteer, Community Service &amp; Social Media Awareness</p>
+                        <p class="community-role">Secretary-General (Development NGO recognized by the Togolese State in
+                            2017), Volunteer, Community Service &amp; Social Media Awareness</p>
                     </div>
                     <div class="community-card">
                         <h3 class="community-org">UnitedYouthWorld</h3>
-                        <p class="community-role">Secretary-General, Volunteer, Community Service &amp; Social Media Awareness</p>
+                        <p class="community-role">Secretary-General, Volunteer, Community Service &amp; Social Media
+                            Awareness</p>
                     </div>
                     <div class="community-card">
                         <h3 class="community-org">Togolaises In Science</h3>
@@ -711,7 +582,8 @@
                     <div class="articles-empty-card">
                         <h3>Articles coming soon</h3>
                         <p>
-                            Freelance writing on tradition, African culture, women's issues, and social realities in Togo,
+                            Freelance writing on tradition, African culture, women's issues, and social realities in
+                            Togo,
                             including pieces for Oozons.
                         </p>
                     </div>
@@ -754,8 +626,8 @@
                     <!-- Service Card 2 -->
                     <div class="project-card">
                         <div class="project-img-wrapper">
-                            <img src="{{ url_for('static', filename='images/ecommerce.jpg') }}" alt="E-Commerce Services"
-                                class="project-img">
+                            <img src="{{ url_for('static', filename='images/ecommerce.jpg') }}"
+                                alt="E-Commerce Services" class="project-img">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">E-Commerce &amp; Digital Marketing</h3>
@@ -775,8 +647,8 @@
                     <!-- Service Card 3 -->
                     <div class="project-card">
                         <div class="project-img-wrapper">
-                            <img src="{{ url_for('static', filename='images/mobile.jpg') }}"
-                                alt="Mobile Applications" class="project-img">
+                            <img src="{{ url_for('static', filename='images/mobile.jpg') }}" alt="Mobile Applications"
+                                class="project-img">
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Mobile Applications</h3>
@@ -823,7 +695,8 @@
                             <div class="contact-item">
                                 <i class="fa-solid fa-phone contact-icon"></i>
                                 <span class="contact-text">
-                                    <a href="tel:+22891453651">+228 91 45 36 51</a> / <a href="tel:+22890292626">90 29 26 26</a>
+                                    <a href="tel:+22891453651">+228 91 45 36 51</a> / <a href="tel:+22890292626">90 29
+                                        26 26</a>
                                 </span>
                             </div>
                             <div class="contact-item">
@@ -833,8 +706,9 @@
                         </div>
                         <!-- Social Icons -->
                         <div class="contact-socials">
-                            <a href="https://www.linkedin.com/in/akossiwa-agossi-augustine-z-b10b22236" class="contact-social-link" target="_blank"
-                                rel="noopener noreferrer" aria-label="LinkedIn">
+                            <a href="https://www.linkedin.com/in/akossiwa-agossi-augustine-z-b10b22236"
+                                class="contact-social-link" target="_blank" rel="noopener noreferrer"
+                                aria-label="LinkedIn">
                                 <i class="fa-brands fa-linkedin"></i>
                             </a>
                             <a href="{{ social.github }}" class="contact-social-link" target="_blank"
@@ -890,8 +764,8 @@
             <a href="#" class="logo footer-logo">agoscreate</a>
             <p class="copyright">© 2026 AGOSCREATE. ALL RIGHTS RESERVED.</p>
             <div class="social-links">
-                <a href="https://www.linkedin.com/in/akossiwa-agossi-augustine-z-b10b22236" class="social-link" target="_blank" rel="noopener noreferrer"
-                    aria-label="LinkedIn">
+                <a href="https://www.linkedin.com/in/akossiwa-agossi-augustine-z-b10b22236" class="social-link"
+                    target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                     <i class="fa-brands fa-linkedin"></i> LinkedIn
                 </a>
                 <a href="{{ social.github }}" class="social-link" target="_blank" rel="noopener noreferrer"
@@ -925,6 +799,21 @@
                 mobileToggle.classList.toggle('active');
                 navMenu.classList.toggle('active');
             });
+
+            // Resume dropdown click toggle
+            const resumeDropdown = document.querySelector('.resume-dropdown');
+            const resumeToggle = document.querySelector('.resume-dropdown-toggle');
+            if (resumeDropdown && resumeToggle) {
+                resumeToggle.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const isOpen = resumeDropdown.classList.toggle('open');
+                    resumeToggle.setAttribute('aria-expanded', String(isOpen));
+                });
+                document.addEventListener('click', () => {
+                    resumeDropdown.classList.remove('open');
+                    resumeToggle.setAttribute('aria-expanded', 'false');
+                });
+            }
 
             const articlesGrid = document.getElementById('articlesGrid');
             const articlesEmpty = document.getElementById('articlesEmpty');
